@@ -1,11 +1,13 @@
 - 👋 Hi, I’m @ronny17
 - 👀 I'm interested in computer science, science, physics and medicine
 - 🌱 I’m currently learning Medicine and Surgery <br><hr>
-I have great motivation in completing assigned tasks within the set time and according to set requirements, I show myself versatile in problem solving and prone to teamwork. 
-I am a lifelong lover of computer science where I experiment by taking professional courses and as a self-taught and pursuing studies. 
-I am always looking for a new position where I can expand professional knowledge and skills.<br>
-I mainly use .NET programming language such as C# but I also know JavaScript, VB.NET and PHP<br>
-<!---
-ronny17/ronny17 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+
+I'm a passionate and self-driven software developer with a strong interest in computer science, technology, and cybersecurity.
+
+I enjoy experimenting with technology, exploring how things work under the hood, and finding creative solutions to technical challenges.
+
+I'm particularly interested in Python, hardware hacking, pen testing, and cybersecurity. I also enjoy experimenting with hardware devices, exploring their vulnerabilities, and learning about security through hands-on projects and ethical hacking.
+
+My main programming language is Python, but I also have experience with C#, PHP, and other technologies.
+
+Always curious, always learning, and always building something new.
